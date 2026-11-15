@@ -132,8 +132,8 @@
     },
     {
       "path": "Inbox/Havremarken 7.md",
-      "uniqueDaysOpened": 3,
-      "totalTimesOpened": 23,
+      "uniqueDaysOpened": 4,
+      "totalTimesOpened": 24,
       "openLogs": [
         {
           "timestampMillis": 1793001863095
@@ -182,6 +182,9 @@
         },
         {
           "timestampMillis": 1793127997152
+        },
+        {
+          "timestampMillis": 1794728258638
         }
       ]
     },
@@ -358,8 +361,8 @@
     },
     {
       "path": "Tasks.md",
-      "uniqueDaysOpened": 3,
-      "totalTimesOpened": 4,
+      "uniqueDaysOpened": 4,
+      "totalTimesOpened": 5,
       "openLogs": [
         {
           "timestampMillis": 1792135818010
@@ -372,6 +375,9 @@
         },
         {
           "timestampMillis": 1792999396978
+        },
+        {
+          "timestampMillis": 1794728250658
         }
       ]
     },
@@ -442,11 +448,14 @@
     },
     {
       "path": "Archive/Documents/Bolig/Havremarken 7/Nybolig/Off. vurdering 2022 og foreløbig vurdering 2024.pdf",
-      "uniqueDaysOpened": 1,
-      "totalTimesOpened": 1,
+      "uniqueDaysOpened": 2,
+      "totalTimesOpened": 2,
       "openLogs": [
         {
           "timestampMillis": 1793001890238
+        },
+        {
+          "timestampMillis": 1794728258430
         }
       ]
     },
@@ -495,11 +504,14 @@
     },
     {
       "path": "Archive/Documents/Bolig/Havremarken 7/Nybolig/Ejendomskort.pdf",
-      "uniqueDaysOpened": 1,
-      "totalTimesOpened": 1,
+      "uniqueDaysOpened": 2,
+      "totalTimesOpened": 2,
       "openLogs": [
         {
           "timestampMillis": 1793001953184
+        },
+        {
+          "timestampMillis": 1794728257542
         }
       ]
     },
@@ -525,31 +537,40 @@
     },
     {
       "path": "Archive/Documents/Bolig/Havremarken 7/Nybolig/Servitut 2 - 5.9.1985.pdf",
-      "uniqueDaysOpened": 1,
-      "totalTimesOpened": 1,
+      "uniqueDaysOpened": 2,
+      "totalTimesOpened": 2,
       "openLogs": [
         {
           "timestampMillis": 1793002033720
+        },
+        {
+          "timestampMillis": 1794728256960
         }
       ]
     },
     {
       "path": "Archive/Documents/Bolig/Havremarken 7/Nybolig/Servitut 3 - 10.09.1985.pdf",
-      "uniqueDaysOpened": 1,
-      "totalTimesOpened": 1,
+      "uniqueDaysOpened": 2,
+      "totalTimesOpened": 2,
       "openLogs": [
         {
           "timestampMillis": 1793002045086
+        },
+        {
+          "timestampMillis": 1794728256576
         }
       ]
     },
     {
       "path": "Archive/Documents/Bolig/Havremarken 7/Nybolig/Ejendomsdatarapport.pdf",
-      "uniqueDaysOpened": 1,
-      "totalTimesOpened": 1,
+      "uniqueDaysOpened": 2,
+      "totalTimesOpened": 2,
       "openLogs": [
         {
           "timestampMillis": 1793002063532
+        },
+        {
+          "timestampMillis": 1794728256072
         }
       ]
     },
@@ -588,14 +609,27 @@
     },
     {
       "path": "Inbox/Sandcastle.md",
-      "uniqueDaysOpened": 2,
-      "totalTimesOpened": 2,
+      "uniqueDaysOpened": 3,
+      "totalTimesOpened": 3,
       "openLogs": [
         {
           "timestampMillis": 1793047024623
         },
         {
           "timestampMillis": 1793127450928
+        },
+        {
+          "timestampMillis": 1794728255007
+        }
+      ]
+    },
+    {
+      "path": "Areas/Home server/Collectd - RRDCached Disk Space Exhaustion.md",
+      "uniqueDaysOpened": 1,
+      "totalTimesOpened": 1,
+      "openLogs": [
+        {
+          "timestampMillis": 1794728295020
         }
       ]
     }

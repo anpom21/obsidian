@@ -4,271 +4,31 @@
     "type": "split",
     "children": [
       {
-        "id": "68c06579bfdde8e7",
-        "type": "tabs",
-        "dimension": 9.532888465204957,
-        "children": [
-          {
-            "id": "206e64d6f35e6d60",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "Archive/Documents/Bolig/Havremarken 7/Nybolig/Off. vurdering 2022 og foreløbig vurdering 2024.pdf",
-                "page": 1,
-                "left": -16,
-                "top": 599,
-                "zoom": 0.9531784719018072
-              },
-              "icon": "lucide-file-text",
-              "title": "Off. vurdering 2022 og foreløbig vurdering 2024"
-            }
-          },
-          {
-            "id": "2aac159c170762ad",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "Archive/Documents/Bolig/Havremarken 7/Nybolig/Ejendomsbidragsbillet 2026.pdf",
-                "page": 2,
-                "left": -11,
-                "top": 722,
-                "zoom": 1.3328965710391627
-              },
-              "icon": "lucide-file-text",
-              "title": "Ejendomsbidragsbillet 2026"
-            }
-          },
-          {
-            "id": "a3fce44f1dc84fd5",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "Archive/Documents/Bolig/Havremarken 7/Nybolig/Varmeopgørelse 2025.pdf",
-                "page": 5,
-                "left": -11,
-                "top": 722,
-                "zoom": 1.3328965710391627
-              },
-              "icon": "lucide-file-text",
-              "title": "Varmeopgørelse 2025"
-            }
-          },
-          {
-            "id": "7e13b92c831e66da",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "Archive/Documents/Bolig/Havremarken 7/BBR-meddelelse.pdf",
-                "page": 4,
-                "left": -11,
-                "top": 722,
-                "zoom": 1.3329413740970941
-              },
-              "icon": "lucide-file-text",
-              "title": "BBR-meddelelse"
-            }
-          },
-          {
-            "id": "568ce9eb58cd1bfa",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "Archive/Documents/Bolig/Havremarken 7/Nybolig/Ejendomskort.pdf",
-                "page": 2,
-                "left": -11,
-                "top": 722,
-                "zoom": 1.3329413740970941
-              },
-              "icon": "lucide-file-text",
-              "title": "Ejendomskort"
-            }
-          },
-          {
-            "id": "30daff0edad55d9c",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "Archive/Documents/Bolig/Havremarken 7/Nybolig/Tingbog.pdf",
-                "page": 3,
-                "left": -11,
-                "top": 790,
-                "zoom": 1.3329861577744928
-              },
-              "icon": "lucide-file-text",
-              "title": "Tingbog"
-            }
-          },
-          {
-            "id": "0d1be21e9e1a9e2b",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "Archive/Documents/Bolig/Havremarken 7/Nybolig/Servitut 1 - 6.11.1957.pdf",
-                "page": 20,
-                "left": -4,
-                "top": 700,
-                "zoom": 1.3634020618556701
-              },
-              "icon": "lucide-file-text",
-              "title": "Servitut 1 - 6.11.1957"
-            }
-          },
-          {
-            "id": "d95fd8967bca6db1",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "Archive/Documents/Bolig/Havremarken 7/Nybolig/Servitut 2 - 5.9.1985.pdf",
-                "page": 11,
-                "left": -11,
-                "top": 103,
-                "zoom": 1.3358585858585859
-              },
-              "icon": "lucide-file-text",
-              "title": "Servitut 2 - 5.9.1985"
-            }
-          },
-          {
-            "id": "20b1391b3867159f",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "Archive/Documents/Bolig/Havremarken 7/Nybolig/Servitut 3 - 10.09.1985.pdf",
-                "page": 6,
-                "left": -12,
-                "top": 76,
-                "zoom": 1.3313758389261745
-              },
-              "icon": "lucide-file-text",
-              "title": "Servitut 3 - 10.09.1985"
-            }
-          },
-          {
-            "id": "8df7279379a3a953",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "Archive/Documents/Bolig/Havremarken 7/Nybolig/Ejendomsdatarapport.pdf",
-                "page": 17,
-                "left": -11,
-                "top": 463,
-                "zoom": 1.3329973541640419
-              },
-              "icon": "lucide-file-text",
-              "title": "Ejendomsdatarapport"
-            }
-          },
-          {
-            "id": "ae007d5c0eb835ac",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Inbox/Sandcastle.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "Sandcastle"
-            }
-          }
-        ],
-        "currentTab": 10
-      },
-      {
-        "id": "c06954f7dc9cd6ce",
-        "type": "tabs",
-        "dimension": 80.79122974261202,
-        "children": [
-          {
-            "id": "aa5a20807f278b1f",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "Archive/Documents/Bolig/Havremarken 7/Nybolig/Salgsopstilling_villa_260_788711.pdf",
-                "page": 1,
-                "left": -10,
-                "top": 269,
-                "zoom": 1.5732463389200628
-              },
-              "icon": "lucide-file-text",
-              "title": "Salgsopstilling_villa_260_788711"
-            }
-          }
-        ]
-      },
-      {
         "id": "a40f79df105b4124",
         "type": "tabs",
-        "dimension": 9.675881792183032,
         "children": [
-          {
-            "id": "47a64bea4ea60c3a",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Inbox/Havremarken 7.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "Havremarken 7"
-            }
-          },
-          {
-            "id": "ebb1a475a679ca19",
-            "type": "leaf",
-            "state": {
-              "type": "release-notes",
-              "state": {
-                "currentVersion": "1.14.5"
-              },
-              "icon": "lucide-book-up",
-              "title": "Release Notes 1.14.5"
-            }
-          },
           {
             "id": "82fa0453497bdccd",
             "type": "leaf",
             "state": {
-              "type": "release-notes",
+              "type": "markdown",
               "state": {
-                "currentVersion": "1.14.4"
+                "file": "Areas/Home server/Collectd - RRDCached Disk Space Exhaustion.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
               },
-              "icon": "lucide-book-up",
-              "title": "Release Notes 1.14.4"
+              "icon": "lucide-file",
+              "title": "Collectd - RRDCached Disk Space Exhaustion"
             }
           }
         ]
@@ -341,7 +101,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 457.5
   },
   "right": {
     "id": "10b7dc54a46eae74",
@@ -476,24 +236,30 @@
       "obsidian-importer:Import notes": false
     }
   },
-  "active": "aa5a20807f278b1f",
+  "active": "82fa0453497bdccd",
   "lastOpenFiles": [
+    "Areas/Home server/Collectd - RRDCached Disk Space Exhaustion.md",
     "Inbox/Havremarken 7.md",
+    "Archive/Documents/Bolig/Havremarken 7/Nybolig/Off. vurdering 2022 og foreløbig vurdering 2024.pdf",
+    "Archive/Documents/Bolig/Havremarken 7/Nybolig/Ejendomsbidragsbillet 2026.pdf",
+    "Archive/Documents/Bolig/Havremarken 7/Nybolig/Varmeopgørelse 2025.pdf",
+    "Archive/Documents/Bolig/Havremarken 7/BBR-meddelelse.pdf",
+    "Archive/Documents/Bolig/Havremarken 7/Nybolig/Ejendomskort.pdf",
+    "Archive/Documents/Bolig/Havremarken 7/Nybolig/Tingbog.pdf",
+    "Archive/Documents/Bolig/Havremarken 7/Nybolig/Servitut 1 - 6.11.1957.pdf",
+    "Archive/Documents/Bolig/Havremarken 7/Nybolig/Servitut 2 - 5.9.1985.pdf",
+    "Archive/Documents/Bolig/Havremarken 7/Nybolig/Servitut 3 - 10.09.1985.pdf",
+    "Archive/Documents/Bolig/Havremarken 7/Nybolig/Ejendomsdatarapport.pdf",
     "Inbox/Sandcastle.md",
+    "Tasks.md",
+    "Inbox/new machines.md",
+    "Ejerskifteforsikring.md",
+    "Daily/2026-11-09.md",
+    "Inbox/FVF Præsentation Feedback.md",
+    "Inbox/2026-10-29 - app testing.md",
     "People/Emma Lykke Holm.md",
     "Inbox/Bank møde.md",
-    "Archive/Documents/Bolig/Havremarken 7/Nybolig/Lokalplan - Område mellem Landbrugsvej og Bjørnemosevej - Boliger erhverv og service - 5-780.pdf",
-    "Archive/Documents/Bolig/Havremarken 7/Nybolig/Ejendomsdatarapport.pdf",
-    "Archive/Documents/Bolig/Havremarken 7/Nybolig/Servitut 3 - 10.09.1985.pdf",
-    "Archive/Documents/Bolig/Havremarken 7/Nybolig/Servitut 2 - 5.9.1985.pdf",
-    "Archive/Documents/Bolig/Havremarken 7/Nybolig/Servitut 1 - 6.11.1957.pdf",
-    "Archive/Documents/Bolig/Havremarken 7/Nybolig/Tingbog.pdf",
-    "Archive/Documents/Bolig/Havremarken 7/Nybolig/Ejendomskort.pdf",
-    "Archive/Documents/Bolig/Havremarken 7/BBR-meddelelse.pdf",
-    "Archive/Documents/Bolig/Havremarken 7/Nybolig/Varmeopgørelse 2025.pdf",
     "Archive/Documents/Bolig/Havremarken 7/Nybolig/Ejendomsbidrags kvittering 2026.png",
-    "Archive/Documents/Bolig/Havremarken 7/Nybolig/Ejendomsbidragsbillet 2026.pdf",
-    "Tasks.md",
     "Padel.md",
     "Inbox/syslog fix.md",
     "Inbox/Security overhaul.md",
@@ -510,12 +276,6 @@
     "Daily/2026-09-24.md",
     "Daily/2026-09-21.md",
     "Projects/Multiboard.md",
-    "Projects/Food planner app.md",
-    "Inbox/Realmæglerne - Kundeuniverset.md",
-    "Inbox/Færøerne.md",
-    "Wing foiling.md",
-    "Daily/2026-09-14.md",
-    "Inbox/Better deep ensemble test.md",
     "IMG_4542.png",
     "IMG_4543.png",
     "IMG_4544.png",
