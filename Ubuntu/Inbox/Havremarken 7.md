@@ -1,6 +1,7 @@
 ---
 created: 2026-06-09
 tags:
+  - hus
 source: https://docs.google.com/spreadsheets/d/1-p3zlqRAhaeQ-_lz0DigkGCTm6zISXQnKvTG3kXtPqw/edit?gid=0#gid=0
 aliases:
 Kontantpris: 2.695.000
@@ -12,14 +13,14 @@ Varmekilde: Fjernvarme
 Energimærk: C
 ---
 ## Dokumenter
+[[Hus dokumenter]]
 
 # Projekter
 
 # Økonomi
 
 # Andet
-## Køberaftale
-![[Købsaftale_Havremarken_7.pdf]]
+
 
 
 

@@ -132,65 +132,29 @@
     },
     {
       "path": "Inbox/Havremarken 7.md",
-      "uniqueDaysOpened": 5,
-      "totalTimesOpened": 26,
+      "uniqueDaysOpened": 1,
+      "totalTimesOpened": 7,
       "openLogs": [
         {
-          "timestampMillis": 1793001863095
+          "timestampMillis": 1789477098539
         },
         {
-          "timestampMillis": 1793001881140
+          "timestampMillis": 1789477287568
         },
         {
-          "timestampMillis": 1793001882744
+          "timestampMillis": 1789478253691
         },
         {
-          "timestampMillis": 1793001885080
+          "timestampMillis": 1789478285434
         },
         {
-          "timestampMillis": 1793001920211
+          "timestampMillis": 1789480126172
         },
         {
-          "timestampMillis": 1793001937726
+          "timestampMillis": 1789480146038
         },
         {
-          "timestampMillis": 1793001940551
-        },
-        {
-          "timestampMillis": 1793001950619
-        },
-        {
-          "timestampMillis": 1793001952485
-        },
-        {
-          "timestampMillis": 1793001965720
-        },
-        {
-          "timestampMillis": 1793002023261
-        },
-        {
-          "timestampMillis": 1793002033400
-        },
-        {
-          "timestampMillis": 1793002044732
-        },
-        {
-          "timestampMillis": 1793002063161
-        },
-        {
-          "timestampMillis": 1793002079988
-        },
-        {
-          "timestampMillis": 1793127997152
-        },
-        {
-          "timestampMillis": 1794728258638
-        },
-        {
-          "timestampMillis": 1795426020940
-        },
-        {
-          "timestampMillis": 1795426392281
+          "timestampMillis": 1789480166881
         }
       ]
     },
@@ -251,11 +215,26 @@
     },
     {
       "path": "Archive/Documents/Bolig/Havremarken 7/Nybolig/Salgsopstilling_villa_260_788711.pdf",
-      "uniqueDaysOpened": 2,
-      "totalTimesOpened": 7,
+      "uniqueDaysOpened": 1,
+      "totalTimesOpened": 6,
       "openLogs": [
         {
-          "timestampMillis": 1793127997471
+          "timestampMillis": 1789478539798
+        },
+        {
+          "timestampMillis": 1789478540315
+        },
+        {
+          "timestampMillis": 1789478590377
+        },
+        {
+          "timestampMillis": 1789478893016
+        },
+        {
+          "timestampMillis": 1789480116127
+        },
+        {
+          "timestampMillis": 1789480124887
         }
       ]
     },
@@ -367,17 +346,17 @@
     },
     {
       "path": "Tasks.md",
-      "uniqueDaysOpened": 5,
-      "totalTimesOpened": 6,
+      "uniqueDaysOpened": 2,
+      "totalTimesOpened": 3,
       "openLogs": [
         {
-          "timestampMillis": 1792999396978
+          "timestampMillis": 1792135818010
         },
         {
-          "timestampMillis": 1794728250658
+          "timestampMillis": 1792135818386
         },
         {
-          "timestampMillis": 1795425931757
+          "timestampMillis": 1792415970450
         }
       ]
     },
@@ -425,286 +404,61 @@
       ]
     },
     {
-      "path": "Archive/Documents/Bolig/Havremarken 7/Nybolig/Tilstandsrapport.pdf",
-      "uniqueDaysOpened": 1,
-      "totalTimesOpened": 5,
-      "openLogs": [
-        {
-          "timestampMillis": 1792999418533
-        },
-        {
-          "timestampMillis": 1792999438994
-        },
-        {
-          "timestampMillis": 1793001383880
-        },
-        {
-          "timestampMillis": 1793001850668
-        },
-        {
-          "timestampMillis": 1793001875544
-        }
-      ]
-    },
-    {
-      "path": "Archive/Documents/Bolig/Havremarken 7/Nybolig/Off. vurdering 2022 og foreløbig vurdering 2024.pdf",
+      "path": "Inbox/2026-10-29 - app testing.md",
       "uniqueDaysOpened": 2,
       "totalTimesOpened": 2,
       "openLogs": [
         {
-          "timestampMillis": 1793001890238
+          "timestampMillis": 1793267224936
         },
         {
-          "timestampMillis": 1794728258430
+          "timestampMillis": 1793786609588
         }
       ]
     },
     {
-      "path": "Archive/Documents/Bolig/Havremarken 7/Nybolig/Ejendomsbidragsbillet 2026.pdf",
+      "path": "Inbox/IP Lookup.md",
       "uniqueDaysOpened": 1,
       "totalTimesOpened": 1,
       "openLogs": [
         {
-          "timestampMillis": 1793001934226
-        }
-      ]
-    },
-    {
-      "path": "Archive/Documents/Bolig/Havremarken 7/Nybolig/Ejendomsbidrags kvittering 2026.png",
-      "uniqueDaysOpened": 1,
-      "totalTimesOpened": 1,
-      "openLogs": [
-        {
-          "timestampMillis": 1793001937940
-        }
-      ]
-    },
-    {
-      "path": "Archive/Documents/Bolig/Havremarken 7/Nybolig/Varmeopgørelse 2025.pdf",
-      "uniqueDaysOpened": 1,
-      "totalTimesOpened": 1,
-      "openLogs": [
-        {
-          "timestampMillis": 1793001942155
-        }
-      ]
-    },
-    {
-      "path": "Archive/Documents/Bolig/Havremarken 7/BBR-meddelelse.pdf",
-      "uniqueDaysOpened": 1,
-      "totalTimesOpened": 2,
-      "openLogs": [
-        {
-          "timestampMillis": 1793001950790
-        },
-        {
-          "timestampMillis": 1793001950977
-        }
-      ]
-    },
-    {
-      "path": "Archive/Documents/Bolig/Havremarken 7/Nybolig/Ejendomskort.pdf",
-      "uniqueDaysOpened": 2,
-      "totalTimesOpened": 2,
-      "openLogs": [
-        {
-          "timestampMillis": 1793001953184
-        },
-        {
-          "timestampMillis": 1794728257542
-        }
-      ]
-    },
-    {
-      "path": "Archive/Documents/Bolig/Havremarken 7/Nybolig/Tingbog.pdf",
-      "uniqueDaysOpened": 1,
-      "totalTimesOpened": 1,
-      "openLogs": [
-        {
-          "timestampMillis": 1793002019900
-        }
-      ]
-    },
-    {
-      "path": "Archive/Documents/Bolig/Havremarken 7/Nybolig/Servitut 1 - 6.11.1957.pdf",
-      "uniqueDaysOpened": 1,
-      "totalTimesOpened": 1,
-      "openLogs": [
-        {
-          "timestampMillis": 1793002023592
-        }
-      ]
-    },
-    {
-      "path": "Archive/Documents/Bolig/Havremarken 7/Nybolig/Servitut 2 - 5.9.1985.pdf",
-      "uniqueDaysOpened": 2,
-      "totalTimesOpened": 2,
-      "openLogs": [
-        {
-          "timestampMillis": 1793002033720
-        },
-        {
-          "timestampMillis": 1794728256960
-        }
-      ]
-    },
-    {
-      "path": "Archive/Documents/Bolig/Havremarken 7/Nybolig/Servitut 3 - 10.09.1985.pdf",
-      "uniqueDaysOpened": 2,
-      "totalTimesOpened": 2,
-      "openLogs": [
-        {
-          "timestampMillis": 1793002045086
-        },
-        {
-          "timestampMillis": 1794728256576
-        }
-      ]
-    },
-    {
-      "path": "Archive/Documents/Bolig/Havremarken 7/Nybolig/Ejendomsdatarapport.pdf",
-      "uniqueDaysOpened": 2,
-      "totalTimesOpened": 2,
-      "openLogs": [
-        {
-          "timestampMillis": 1793002063532
-        },
-        {
-          "timestampMillis": 1794728256072
-        }
-      ]
-    },
-    {
-      "path": "Archive/Documents/Bolig/Havremarken 7/Nybolig/Lokalplan - Område mellem Landbrugsvej og Bjørnemosevej - Boliger erhverv og service - 5-780.pdf",
-      "uniqueDaysOpened": 1,
-      "totalTimesOpened": 1,
-      "openLogs": [
-        {
-          "timestampMillis": 1793002080302
-        }
-      ]
-    },
-    {
-      "path": "Inbox/Bank møde.md",
-      "uniqueDaysOpened": 1,
-      "totalTimesOpened": 1,
-      "openLogs": [
-        {
-          "timestampMillis": 1793003101516
-        }
-      ]
-    },
-    {
-      "path": "People/Emma Lykke Holm.md",
-      "uniqueDaysOpened": 1,
-      "totalTimesOpened": 2,
-      "openLogs": [
-        {
-          "timestampMillis": 1793003130653
-        },
-        {
-          "timestampMillis": 1793047019640
-        }
-      ]
-    },
-    {
-      "path": "Inbox/Sandcastle.md",
-      "uniqueDaysOpened": 3,
-      "totalTimesOpened": 3,
-      "openLogs": [
-        {
-          "timestampMillis": 1793047024623
-        },
-        {
-          "timestampMillis": 1793127450928
-        },
-        {
-          "timestampMillis": 1794728255007
-        }
-      ]
-    },
-    {
-      "path": "Areas/Home server/Collectd - RRDCached Disk Space Exhaustion.md",
-      "uniqueDaysOpened": 1,
-      "totalTimesOpened": 1,
-      "openLogs": [
-        {
-          "timestampMillis": 1794728295020
+          "timestampMillis": 1794386144524
         }
       ]
     },
     {
       "path": "Inbox/new machines.md",
-      "uniqueDaysOpened": 1,
-      "totalTimesOpened": 2,
+      "uniqueDaysOpened": 2,
+      "totalTimesOpened": 3,
       "openLogs": [
         {
-          "timestampMillis": 1795425980765
+          "timestampMillis": 1794404006435
         },
         {
-          "timestampMillis": 1795425990940
+          "timestampMillis": 1794404006612
+        },
+        {
+          "timestampMillis": 1794828809753
         }
       ]
     },
     {
-      "path": "Inbox/2026-10-29 - app testing.md",
-      "uniqueDaysOpened": 1,
-      "totalTimesOpened": 4,
-      "openLogs": [
-        {
-          "timestampMillis": 1795425993457
-        },
-        {
-          "timestampMillis": 1795426013276
-        },
-        {
-          "timestampMillis": 1795426032809
-        },
-        {
-          "timestampMillis": 1795426056576
-        }
-      ]
-    },
-    {
-      "path": "People/Line (Nabo).md",
-      "uniqueDaysOpened": 1,
-      "totalTimesOpened": 2,
-      "openLogs": [
-        {
-          "timestampMillis": 1795426071285
-        },
-        {
-          "timestampMillis": 1795426154128
-        }
-      ]
-    },
-    {
-      "path": "People/Rasmus Heide.md",
+      "path": "Areas/Linux/syslog bloat.md",
       "uniqueDaysOpened": 1,
       "totalTimesOpened": 1,
       "openLogs": [
         {
-          "timestampMillis": 1795426138380
+          "timestampMillis": 1794828814533
         }
       ]
     },
     {
-      "path": "People/Kristine (Nabo).md",
+      "path": "Areas/Linux/Chezmoi.md",
       "uniqueDaysOpened": 1,
       "totalTimesOpened": 1,
       "openLogs": [
         {
-          "timestampMillis": 1795426207731
-        }
-      ]
-    },
-    {
-      "path": "Inbox/Hus dokumenter.md",
-      "uniqueDaysOpened": 1,
-      "totalTimesOpened": 1,
-      "openLogs": [
-        {
-          "timestampMillis": 1795426529933
+          "timestampMillis": 1794922702414
         }
       ]
     }
