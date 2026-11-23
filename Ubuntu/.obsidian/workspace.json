@@ -61,7 +61,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "People/Kristine (Nabo).md",
+                "file": "Inbox/Havremarken 7.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -76,7 +76,31 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Kristine (Nabo)"
+              "title": "Havremarken 7"
+            }
+          },
+          {
+            "id": "0765cb5d08a32d6f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Inbox/Hus dokumenter.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Hus dokumenter"
             }
           },
           {
@@ -92,7 +116,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -297,14 +321,16 @@
       "obsidian-importer:Import notes": false
     }
   },
-  "active": "a161719c75d5f308",
+  "active": "0765cb5d08a32d6f",
   "lastOpenFiles": [
-    "People/Line (Nabo).md",
+    "Inbox/Havremarken 7.md",
+    "Inbox/Hus dokumenter.md",
     "People/Kristine (Nabo).md",
+    "Projects/House",
+    "People/Line (Nabo).md",
     "People/Rasmus Heide.md",
     "Inbox/2026-10-29 - app testing.md",
     "The Training Bible/image.png.md",
-    "Inbox/Havremarken 7.md",
     "Inbox/FVF Præsentation Feedback.md",
     "Inbox/new machines.md",
     "Inbox/FVF Præsentation Feedback 1.md",
@@ -320,7 +346,6 @@
     "Archive/Documents/Bolig/Havremarken 7/Nybolig/Servitut 1 - 6.11.1957.pdf",
     "Archive/Documents/Bolig/Havremarken 7/Nybolig/Servitut 2 - 5.9.1985.pdf",
     "Archive/Documents/Bolig/Havremarken 7/Nybolig/Servitut 3 - 10.09.1985.pdf",
-    "Archive/Documents/Bolig/Havremarken 7/Nybolig/Ejendomsdatarapport.pdf",
     "Inbox/Sandcastle.md",
     "Ejerskifteforsikring.md",
     "Daily/2026-11-09.md",
@@ -336,7 +361,6 @@
     "Daily/2026-10-10.md",
     "Daily/2026-10-11.md",
     "Pasted image 20261011114420.png",
-    "ARIS/Sorteringslister.md",
     "IMG_4542.png",
     "IMG_4543.png",
     "IMG_4544.png",

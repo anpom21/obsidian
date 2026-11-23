@@ -11,6 +11,13 @@ Byggeår: "1985"
 Varmekilde: Fjernvarme
 Energimærk: C
 ---
+## Dokumenter
+
+# Projekter
+
+# Økonomi
+
+# Andet
 ## Køberaftale
 ![[Købsaftale_Havremarken_7.pdf]]
 
@@ -145,15 +152,6 @@ Kilder: [[GF - Årsregnskab 2025.pdf]], [[GF - Budget 2026.pdf]], [[GF - vedtæg
 - Gjensidige: Basis 5 år 22.552 kr. / 10 år 33.803 kr.; Udvidet 5 år 31.739 kr. / 10 år 47.584 kr. (5.300 kr. selvrisiko); med rabat ved samtidig husforsikring: Basis 5 år 19.177 kr. (spar 3.339 kr.) osv. Husforsikring vejledende 265–578 kr./md. afhængig af niveau.
 - Alle tilbud bemærker at forhold nævnt i tilstandsrapporten/el-rapporten IKKE er dækket.
 
-#### Dansk Boligforsikring
-![[IMG_4543.png]]
-![[IMG_4542.png]]
-
-#### Alm. Brand
-![[IMG_4545.png]]
-![[IMG_4544.png]]
-#### Gjensidig
-![[IMG_4547.png]]
 
 Kilder: [[Husforsikring, police.pdf]], [[Ejerskifteforsikring, tilbud - Alm. brand.pdf]], [[Ejerskifteforsikring, tilbud - Dansk Boligforsikring.pdf]], [[Ejerskifteforsikring, tilbud - Gjensidige.pdf]]
 

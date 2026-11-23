@@ -16,7 +16,9 @@ email:
 partner:
 ---
 
-# <% tp.file.title %>
+# Kristine ?
+- Nabo 
+- Biotekniker?
 ## Details 
 > [!info]- Nuværende alder: 
 > `=date(today)-date(this.birthday)`
