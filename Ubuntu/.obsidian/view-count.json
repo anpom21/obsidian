@@ -240,8 +240,8 @@
     },
     {
       "path": "Daily/2026-09-21.md",
-      "uniqueDaysOpened": 2,
-      "totalTimesOpened": 35,
+      "uniqueDaysOpened": 1,
+      "totalTimesOpened": 33,
       "openLogs": [
         {
           "timestampMillis": 1789980331563
@@ -341,318 +341,147 @@
         },
         {
           "timestampMillis": 1789989947132
-        },
-        {
-          "timestampMillis": 1790237076673
-        },
-        {
-          "timestampMillis": 1790237077090
         }
       ]
     },
     {
-      "path": "Daily/2026-09-24.md",
-      "uniqueDaysOpened": 4,
-      "totalTimesOpened": 82,
+      "path": "Tasks.md",
+      "uniqueDaysOpened": 3,
+      "totalTimesOpened": 5,
       "openLogs": [
         {
-          "timestampMillis": 1790237096194
+          "timestampMillis": 1796979516177
         },
         {
-          "timestampMillis": 1790237677884
-        },
-        {
-          "timestampMillis": 1790237978504
-        },
-        {
-          "timestampMillis": 1790238278987
-        },
-        {
-          "timestampMillis": 1790238579454
-        },
-        {
-          "timestampMillis": 1790238879886
-        },
-        {
-          "timestampMillis": 1790239180295
-        },
-        {
-          "timestampMillis": 1790239480742
-        },
-        {
-          "timestampMillis": 1790239781178
-        },
-        {
-          "timestampMillis": 1790239783579
-        },
-        {
-          "timestampMillis": 1790240382198
-        },
-        {
-          "timestampMillis": 1790240682742
-        },
-        {
-          "timestampMillis": 1790240983175
-        },
-        {
-          "timestampMillis": 1790241283587
-        },
-        {
-          "timestampMillis": 1790241584028
-        },
-        {
-          "timestampMillis": 1790241884445
-        },
-        {
-          "timestampMillis": 1790242184865
-        },
-        {
-          "timestampMillis": 1790242485319
-        },
-        {
-          "timestampMillis": 1790242785745
-        },
-        {
-          "timestampMillis": 1790243086164
-        },
-        {
-          "timestampMillis": 1790243386573
-        },
-        {
-          "timestampMillis": 1790243686984
-        },
-        {
-          "timestampMillis": 1790243987444
-        },
-        {
-          "timestampMillis": 1790244287890
-        },
-        {
-          "timestampMillis": 1790244588325
-        },
-        {
-          "timestampMillis": 1790244888821
-        },
-        {
-          "timestampMillis": 1790245189225
-        },
-        {
-          "timestampMillis": 1790250485965
-        },
-        {
-          "timestampMillis": 1790250887463
-        },
-        {
-          "timestampMillis": 1790251187998
-        },
-        {
-          "timestampMillis": 1790251488485
-        },
-        {
-          "timestampMillis": 1790251789087
-        },
-        {
-          "timestampMillis": 1790252089586
-        },
-        {
-          "timestampMillis": 1790252390047
-        },
-        {
-          "timestampMillis": 1790252690937
-        },
-        {
-          "timestampMillis": 1790252991369
-        },
-        {
-          "timestampMillis": 1790253291859
-        },
-        {
-          "timestampMillis": 1790253592385
-        },
-        {
-          "timestampMillis": 1790253892832
-        },
-        {
-          "timestampMillis": 1790254113705
-        },
-        {
-          "timestampMillis": 1790254203557
-        },
-        {
-          "timestampMillis": 1790254794164
-        },
-        {
-          "timestampMillis": 1790255094653
-        },
-        {
-          "timestampMillis": 1790255395126
-        },
-        {
-          "timestampMillis": 1790255695547
-        },
-        {
-          "timestampMillis": 1790255996040
-        },
-        {
-          "timestampMillis": 1790256296534
-        },
-        {
-          "timestampMillis": 1790256597012
-        },
-        {
-          "timestampMillis": 1790256897460
-        },
-        {
-          "timestampMillis": 1790257197920
-        },
-        {
-          "timestampMillis": 1790257498340
-        },
-        {
-          "timestampMillis": 1790257798835
-        },
-        {
-          "timestampMillis": 1790258099279
-        },
-        {
-          "timestampMillis": 1790258399778
-        },
-        {
-          "timestampMillis": 1790258700258
-        },
-        {
-          "timestampMillis": 1790259000666
-        },
-        {
-          "timestampMillis": 1790259301133
-        },
-        {
-          "timestampMillis": 1790259601636
-        },
-        {
-          "timestampMillis": 1790259902098
-        },
-        {
-          "timestampMillis": 1790260202589
-        },
-        {
-          "timestampMillis": 1790260503046
-        },
-        {
-          "timestampMillis": 1790260803507
-        },
-        {
-          "timestampMillis": 1790348384504
-        },
-        {
-          "timestampMillis": 1790348685052
-        },
-        {
-          "timestampMillis": 1790578431721
-        },
-        {
-          "timestampMillis": 1790578732352
-        },
-        {
-          "timestampMillis": 1790579032924
-        },
-        {
-          "timestampMillis": 1790579333479
-        },
-        {
-          "timestampMillis": 1790579633944
-        },
-        {
-          "timestampMillis": 1790579934452
-        },
-        {
-          "timestampMillis": 1790580234882
-        },
-        {
-          "timestampMillis": 1791887172034
-        },
-        {
-          "timestampMillis": 1791887173534
-        },
-        {
-          "timestampMillis": 1791887535021
-        },
-        {
-          "timestampMillis": 1791887838346
-        },
-        {
-          "timestampMillis": 1791888140207
-        },
-        {
-          "timestampMillis": 1791888442730
-        },
-        {
-          "timestampMillis": 1791888746434
-        },
-        {
-          "timestampMillis": 1791889048223
-        },
-        {
-          "timestampMillis": 1791889351071
-        },
-        {
-          "timestampMillis": 1791889653540
-        },
-        {
-          "timestampMillis": 1791889957180
+          "timestampMillis": 1796979961877
         }
       ]
     },
     {
-      "path": "Daily/2026-12-07.md",
+      "path": "Daily/2026-10-16.md",
+      "uniqueDaysOpened": 1,
+      "totalTimesOpened": 1,
+      "openLogs": [
+        {
+          "timestampMillis": 1792135822871
+        }
+      ]
+    },
+    {
+      "path": "Daily/2026-10-15.md",
+      "uniqueDaysOpened": 1,
+      "totalTimesOpened": 1,
+      "openLogs": [
+        {
+          "timestampMillis": 1792135832788
+        }
+      ]
+    },
+    {
+      "path": "Inbox/Security overhaul.md",
+      "uniqueDaysOpened": 2,
+      "totalTimesOpened": 2,
+      "openLogs": [
+        {
+          "timestampMillis": 1792415977073
+        },
+        {
+          "timestampMillis": 1792667429189
+        }
+      ]
+    },
+    {
+      "path": "Inbox/syslog fix.md",
+      "uniqueDaysOpened": 1,
+      "totalTimesOpened": 1,
+      "openLogs": [
+        {
+          "timestampMillis": 1792667483642
+        }
+      ]
+    },
+    {
+      "path": "Inbox/2026-10-29 - app testing.md",
+      "uniqueDaysOpened": 2,
+      "totalTimesOpened": 2,
+      "openLogs": [
+        {
+          "timestampMillis": 1793267224936
+        },
+        {
+          "timestampMillis": 1793786609588
+        }
+      ]
+    },
+    {
+      "path": "Inbox/IP Lookup.md",
+      "uniqueDaysOpened": 1,
+      "totalTimesOpened": 1,
+      "openLogs": [
+        {
+          "timestampMillis": 1794386144524
+        }
+      ]
+    },
+    {
+      "path": "Inbox/new machines.md",
+      "uniqueDaysOpened": 2,
+      "totalTimesOpened": 3,
+      "openLogs": [
+        {
+          "timestampMillis": 1794404006435
+        },
+        {
+          "timestampMillis": 1794404006612
+        },
+        {
+          "timestampMillis": 1794828809753
+        }
+      ]
+    },
+    {
+      "path": "Areas/Linux/syslog bloat.md",
+      "uniqueDaysOpened": 1,
+      "totalTimesOpened": 1,
+      "openLogs": [
+        {
+          "timestampMillis": 1794828814533
+        }
+      ]
+    },
+    {
+      "path": "Areas/Linux/Chezmoi.md",
+      "uniqueDaysOpened": 1,
+      "totalTimesOpened": 1,
+      "openLogs": [
+        {
+          "timestampMillis": 1794922702414
+        }
+      ]
+    },
+    {
+      "path": "Daily/2026-12-11.md",
       "uniqueDaysOpened": 1,
       "totalTimesOpened": 3,
       "openLogs": [
         {
-          "timestampMillis": 1796633628196
+          "timestampMillis": 1796979959968
         },
         {
-          "timestampMillis": 1796634227613
+          "timestampMillis": 1796979962462
         },
         {
-          "timestampMillis": 1796634528805
+          "timestampMillis": 1796979999355
         }
       ]
     },
     {
       "path": "Daily/2026-12-10.md",
       "uniqueDaysOpened": 1,
-      "totalTimesOpened": 10,
+      "totalTimesOpened": 1,
       "openLogs": [
         {
-          "timestampMillis": 1796911075188
-        },
-        {
-          "timestampMillis": 1796911675166
-        },
-        {
-          "timestampMillis": 1796911976147
-        },
-        {
-          "timestampMillis": 1796913978737
-        },
-        {
-          "timestampMillis": 1796913979092
-        },
-        {
-          "timestampMillis": 1796914279725
-        },
-        {
-          "timestampMillis": 1796914284599
-        },
-        {
-          "timestampMillis": 1796914767822
-        },
-        {
-          "timestampMillis": 1796915079863
-        },
-        {
-          "timestampMillis": 1796915197568
+          "timestampMillis": 1796980005957
         }
       ]
     }

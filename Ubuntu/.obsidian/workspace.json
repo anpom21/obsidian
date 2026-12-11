@@ -85,7 +85,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Tasks.md",
+                "file": "Daily/2026-12-10.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -100,7 +100,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Tasks"
+              "title": "2026-12-10"
             }
           }
         ],
@@ -311,6 +311,8 @@
   },
   "active": "b9cd3c740cba4e77",
   "lastOpenFiles": [
+    "Daily/2026-12-11.md",
+    "Tasks.md",
     "conflict-files-obsidian-git.md",
     "Daily/2026-12-10.md",
     "Daily/2026-12-07.md",
@@ -336,9 +338,7 @@
     "Inbox/FVF Præsentation Feedback.md",
     "Inbox/new machines.md",
     "Inbox/FVF Præsentation Feedback 1.md",
-    "Tasks.md",
     "Archive/Documents/Bolig/Havremarken 7/Bolig rennovering 2026.md",
-    "Areas/Home server/Collectd - RRDCached Disk Space Exhaustion.md",
     "Archive/Documents/Bolig/Havremarken 7/Nybolig/Off. vurdering 2022 og foreløbig vurdering 2024.pdf",
     "Archive/Documents/Bolig/Havremarken 7/Nybolig/Ejendomsbidragsbillet 2026.pdf",
     "Archive/Documents/Bolig/Havremarken 7/Nybolig/Varmeopgørelse 2025.pdf",
