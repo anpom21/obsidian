@@ -22,3 +22,7 @@
 ![[Sorteringsvejledning, PDF, STOR skrift, 01.04. 2026.pdf]]
 
 ![[Pasted image 20260907093301.png]]
+
+## Motas
+### Version 15 - 2026 Januar
+![[Sorteringsvejledning alle produkter januar 2026 ver.16.pdf]]

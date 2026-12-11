@@ -1,12 +1,12 @@
 ---
-created: <% tp.date.now("YYYY-MM-DD") %>
+created: 2026-11-29
 tags:
   - person
   - nabo
 source:
 aliases:
   - 
-id: p-<% tp.date.now("YYYYMMDDHHmmss") %>
+id: p-20261129193007
 type: person
 relationship: friend
 birthday:
